@@ -8,7 +8,7 @@ This package implements cool400 with CHOMP planner. To run this package, create 
 Download this package(.zip) and extract in catkin_cool400/src/ 
 `source ../devel/setup.bash`
 `catkin_make`
-This for demo :+1: 
+This command is for demo: 
 `roslaunch cool_400 demo.launch`
 
 To change the planner to OMPL:
